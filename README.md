@@ -1,6 +1,9 @@
 # QCredit — Credit Portfolio Optimization with QAOA
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bublitz/qcredit-qaoa/blob/main/QCredit_QAOA.ipynb)
+[![CI](https://github.com/bublitz/qcredit-qaoa/actions/workflows/ci.yml/badge.svg)](https://github.com/bublitz/qcredit-qaoa/actions/workflows/ci.yml)
+
+![QCredit — Otimização Quântica de Crédito](./QCredit3_Otimização_Quântica_de_Crédito.png)
 
 A didactic implementation of the **Quantum Approximate Optimization Algorithm (QAOA)** applied to a constrained credit-portfolio selection problem using **Qiskit**.
 
@@ -95,11 +98,26 @@ A real credit-decision system would also require appropriate governance, regulat
 
 ```text
 qcredit-qaoa/
+├── .github/workflows/ci.yml
+├── src/
+│   └── qcredit_model.py
+├── tests/
+│   └── test_qcredit_model.py
 ├── QCredit_QAOA.ipynb
+├── QCredit3_Otimização_Quântica_de_Crédito.png
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-└── images/
+└── LICENSE
+```
+
+## Running Tests
+
+To validate the classical reference model, exact enumeration (`2^6 = 64`), quadratic constraint penalties, and sensitivity scenarios:
+
+```bash
+pip install pytest
+pytest -v
 ```
 
 ## Running Locally
